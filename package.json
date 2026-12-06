@@ -10,7 +10,7 @@
   "devDependencies": {
     "eslint": "^10.15.0",
     "husky": "^9.0.0",
-    "lint-staged": "^17.6.2"
+    "lint-staged": "^17.6.3"
   },
   "lint-staged": {
     "src/**/*.js": "eslint"
